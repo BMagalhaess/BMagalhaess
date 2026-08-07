@@ -108,7 +108,7 @@ status:        🟢 disponível para novos projetos
 > status: em produção
 > stack: React · Node.js · PostgreSQL
 ```
-Breve descrição futurista do que o projeto faz e qual problema resolve.
+Breve descrição do que o projeto faz e qual problema resolve.
 
 ![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=projeto-1&theme=chartreuse-dark&bg_color=0F2027&title_color=00F0FF&text_color=C9D1D9&icon_color=00F0FF&border_color=203A43)
 
@@ -120,7 +120,7 @@ Breve descrição futurista do que o projeto faz e qual problema resolve.
 > status: em desenvolvimento
 > stack: Python · FastAPI · IA
 ```
-Breve descrição futurista do que o projeto faz e qual problema resolve.
+Breve descrição do que o projeto faz e qual problema resolve.
 
 ![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=projeto-2&theme=chartreuse-dark&bg_color=0F2027&title_color=00F0FF&text_color=C9D1D9&icon_color=00F0FF&border_color=203A43)
 
@@ -134,7 +134,7 @@ Breve descrição futurista do que o projeto faz e qual problema resolve.
 > status: mantido
 > stack: TypeScript · Next.js
 ```
-Breve descrição futurista do que o projeto faz e qual problema resolve.
+Breve descrição do que o projeto faz e qual problema resolve.
 
 ![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=projeto-3&theme=chartreuse-dark&bg_color=0F2027&title_color=00F0FF&text_color=C9D1D9&icon_color=00F0FF&border_color=203A43)
 
@@ -146,7 +146,7 @@ Breve descrição futurista do que o projeto faz e qual problema resolve.
 > status: arquivado
 > stack: Java · Spring Boot
 ```
-Breve descrição futurista do que o projeto faz e qual problema resolve.
+Breve descrição do que o projeto faz e qual problema resolve.
 
 ![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=SEU-USUARIO&repo=projeto-4&theme=chartreuse-dark&bg_color=0F2027&title_color=00F0FF&text_color=C9D1D9&icon_color=00F0FF&border_color=203A43)
 
