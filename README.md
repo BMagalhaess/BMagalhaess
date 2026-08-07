@@ -52,8 +52,6 @@ status:        🟢 disponível para novos projetos
 ### ⚙️ Linguagens
 ![Python](https://img.shields.io/badge/Python-0F2027?style=for-the-badge&logo=python&logoColor=00F0FF)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F2027?style=for-the-badge&logo=javascript&logoColor=00F0FF)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F2027?style=for-the-badge&logo=typescript&logoColor=00F0FF)
-![Java](https://img.shields.io/badge/Java-0F2027?style=for-the-badge&logo=openjdk&logoColor=00F0FF)
 ![C++](https://img.shields.io/badge/C%2B%2B-0F2027?style=for-the-badge&logo=cplusplus&logoColor=00F0FF)
 
 ### 🌐 Frontend
