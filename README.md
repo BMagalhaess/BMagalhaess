@@ -11,13 +11,13 @@
   <br/><br/>
 
   <!-- REDES SOCIAIS E CONTATO -->
-  <a href="[https://linkedin.com](https://www.linkedin.com/in/bernardo-magalh%C3%A3es-089653391/)" target="_blank">
+  <a href="https://www.linkedin.com/in/bernardo-magalh%C3%A3es-089653391/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=00F2FE" alt="LinkedIn"/>
   </a>
-  <a href="mailto:seu-email@dominio.com">
+  <a href="mailto:bernardo.maga2009@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00F2FE" alt="Gmail"/>
   </a>
-  <a href="https://instagram.com" target="_blank">
+  <a href="https://www.instagram.com/bernardo.maga2009/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&color=00F2FE" alt="Instagram"/>
   </a>
 
@@ -31,7 +31,7 @@
 
 ```yaml
 User: Bernardo Magalhães
-Role: Desenvolvedor(a) Full-Stack / Entusiasta de IA
+Role: Desenvolvedor Full-Stack / Entusiasta de IA
 Status: Online & Ready to Deploy
 Location: Brazil
 Core_Focus: Web Development, Database Architecture & Automation
