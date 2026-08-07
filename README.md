@@ -7,7 +7,7 @@
 
 <!-- TYPING ANIMATION -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=90&lines=%3E+Inicializando+perfil...;%3E+Carregando+m%C3%B3dulos+de+IA...;%3E+Ol%C3%A1%2C+eu+sou+o+BERNARDO;%3E+Full-Stack+%2F+AI+Systems+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=90&lines=%3E+Inicializando+perfil...;%3E+Carregando+m%C3%B3dulos+de+IA...;%3E+Ol%C3%A1%2C+eu+sou+o+BERNARDO;%3E+Full-Stack+%2F+AI+Systems+Engineer" alt="Typing SVG" <br/> />
 </a>
 
 <br/><br/>
