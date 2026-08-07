@@ -29,8 +29,8 @@
 ```yaml
 > whoami
 
-nome:          Seu Nome
-alias:         SEU_ALIAS
+nome:          Bernardo Magalhães
+alias:         BMagalhaess
 localizacao:   Belo Horizonte, Brasil 🇧🇷
 ocupacao:      Desenvolvedor(a) Full-Stack / Entusiasta de IA
 foco_atual:    Sistemas inteligentes & interfaces futuristas
