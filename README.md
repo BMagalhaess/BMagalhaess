@@ -30,8 +30,8 @@
 ### 💻 System Information // Sobre Mim
 
 ```yaml
-User: Developer
-Role: Full-Stack Software Engineer
+User: Bernardo Magalhães
+Role: Desenvolvedor(a) Full-Stack / Entusiasta de IA
 Status: Online & Ready to Deploy
 Location: Brazil
 Core_Focus: Web Development, Database Architecture & Automation
