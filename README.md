@@ -117,18 +117,18 @@ $ root@jarvis-core:~# _
 <div align="center">
 
   <!-- Readme Stats & Top Languages -->
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=cyberpunk&hide_border=true&title_color=00F2FE&icon_color=00F2FE&text_color=ffffff&bg_color=050505" alt="GitHub Stats" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=cyberpunk&hide_border=true&title_color=00F2FE&text_color=ffffff&bg_color=050505" alt="Top Languages" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api?username=BMagalhaess&show_icons=true&theme=cyberpunk&hide_border=true&title_color=00F2FE&icon_color=00F2FE&text_color=ffffff&bg_color=050505" alt="GitHub Stats" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BMagalhaess&layout=compact&theme=cyberpunk&hide_border=true&title_color=00F2FE&text_color=ffffff&bg_color=050505" alt="Top Languages" />
 
   <br/><br/>
 
   <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=cyberpunk&hide_border=true&background=050505&ring=00F2FE&fire=00F2FE&currStreakLabel=00F2FE" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BMagalhaess&theme=cyberpunk&hide_border=true&background=050505&ring=00F2FE&fire=00F2FE&currStreakLabel=00F2FE" alt="Streak Stats" />
 
   <br/><br/>
 
   <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU_USUARIO&theme=react-dark&bg_color=050505&color=00F2FE&line=00F2FE&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BMagalhaess&theme=react-dark&bg_color=050505&color=00F2FE&line=00F2FE&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 
 </div>
 
@@ -137,7 +137,7 @@ $ root@jarvis-core:~# _
 ### 🏆 System Achievements // GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=onedark&column=4&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=BMagalhaess&theme=onedark&column=4&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
 </div>
 
 ---
@@ -146,9 +146,9 @@ $ root@jarvis-core:~# _
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake.svg">
   </picture>
 </div>
 
