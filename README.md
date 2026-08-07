@@ -12,6 +12,7 @@
 </a>
 
 <br/>
+<br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SEU-USUARIO&label=SYSTEM%20ACCESS%20COUNT&color=00F0FF&style=for-the-badge)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-00F0FF?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0F2027)
