@@ -4,14 +4,14 @@
 <!-- BANNER PRINCIPAL - EFEITO DE INICIALIZAÇÃO -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=SYSTEM%20INITIALIZED&fontSize=45&fontColor=00F0FF&fontAlignY=35&desc=Welcome%20to%20my%20core%20directory&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
 
+<br/>
 
 <!-- TYPING ANIMATION -->
-<br/>
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&multiline=true&repeat=true&width=600&height=90&lines=%3E+Inicializando+perfil...;%3E+Carregando+m%C3%B3dulos+de+IA...;%3E+Ol%C3%A1%2C+eu+sou+o+BERNARDO;%3E+Full-Stack+%2F+AI+Systems+Engineer" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=SEU-USUARIO&label=SYSTEM%20ACCESS%20COUNT&color=00F0FF&style=for-the-badge)
 ![Status](https://img.shields.io/badge/STATUS-ONLINE-00F0FF?style=for-the-badge&logo=statuspage&logoColor=white&labelColor=0F2027)
