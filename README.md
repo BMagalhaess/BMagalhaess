@@ -11,7 +11,7 @@
   <br/><br/>
 
   <!-- REDES SOCIAIS E CONTATO -->
-  <a href="https://linkedin.com](https://www.linkedin.com/in/bernardo-magalh%C3%A3es-089653391/)" target="_blank">
+  <a href="[https://linkedin.com](https://www.linkedin.com/in/bernardo-magalh%C3%A3es-089653391/)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=00F2FE" alt="LinkedIn"/>
   </a>
   <a href="mailto:seu-email@dominio.com">
