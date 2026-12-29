@@ -28,7 +28,7 @@ Sou **técnico em T.I. formado pelo COTEMIG, unidade Barroca**, e desenvolvo **s
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,php,mysql,supabase,git,github,vscode,linux&perline=6" alt="HTML, CSS, JavaScript, Python, PHP, MySQL, Supabase, Git, GitHub, VS Code e Linux"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,php,mysql,supabase,github,vscode,linux&perline=6" alt="HTML, CSS, JavaScript, Python, PHP, MySQL, Supabase, GitHub, VS Code e Linux"/>
 
 </div>
 
