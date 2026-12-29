@@ -1,11 +1,11 @@
 <div align="center">
 
   <!-- BANNER PRINCIPAL -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,40:4FACFE,100:000000&height=220&section=header&text=SYSTEM%20ONLINE:%20JARVIS%20INTERFACE&fontSize=28&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F2FE,40:4FACFE,100:000000&height=220&section=header&text=BERNARDO%20MAGALHAES&fontSize=32&fontColor=ffffff&fontAlignY=35&animation=twinkling" width="100%" alt="Header Banner"/>
 
   <!-- TYPING ANIMATION -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=500&lines=Full-Stack+Developer;AI+%26+Automation+Enthusiast;Building+Next-Gen+Software;INITIALIZING+CORE+MODULES..." alt="Typing Effect" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=560&lines=Tecnico+em+T.I.+%7C+COTEMIG+Barroca;Desenvolvedor+Web;Sites+para+negocios+reais;Belo+Horizonte+%7C+Minas+Gerais" alt="Typing Effect" />
   </a>
 
   <br/><br/>
@@ -27,32 +27,31 @@
 
 ---
 
-### 💻 System Information // Sobre Mim
+### 💻 Sobre Mim
 
 ```yaml
-User: Bernardo Magalhães
-Role: Desenvolvedor Full-Stack / Entusiasta de IA
-Status: Online & Ready to Deploy
-Location: Brazil
-Core_Focus: Web Development, Database Architecture & Automation
-Architecture: PHP, Python, JavaScript, HTML5/CSS3, SQL
+Nome: Bernardo Magalhães
+Formação: Técnico em T.I. — COTEMIG, unidade Barroca
+Foco: Desenvolvimento web e sites para negócios reais
+Localização: Belo Horizonte / Minas Gerais — Brasil
+Stack: HTML5, CSS3, JavaScript, Python, PHP e SQL
 ```
 
 > *"A tecnologia é apenas a ferramenta. A arquitetura e a lógica movem o mundo."*
 
 ---
 
-### 🛠️ Core Tech Stack
+### 🛠️ Tech Stack
 
 <div align="center">
 
-  <!-- Linguagens Principal -->
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" />
 
 </div>
 
@@ -60,7 +59,6 @@ Architecture: PHP, Python, JavaScript, HTML5/CSS3, SQL
 
 <div align="center">
 
-  <!-- Ferramentas e Ambientes -->
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
@@ -70,100 +68,66 @@ Architecture: PHP, Python, JavaScript, HTML5/CSS3, SQL
 
 ---
 
-### ⚡ Featured Projects // Módulos em Destaque
+### ⚡ Projetos em Destaque
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">⚡ Project Alpha</h3>
-      <p align="center">
-        Aplicação Full-Stack moderna construída com foco em performance, arquitetura escalável e interface intuitiva.
-      </p>
-      <p align="center">
-        <code>PHP</code> <code>MySQL</code> <code>JavaScript</code>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center">🤖 Cyber-Automation</h3>
-      <p align="center">
-        Scripts de automação e manipulação de dados de alta velocidade desenvolvidos em Python.
-      </p>
-      <p align="center">
-        <code>Python</code> <code>Automation</code> <code>API</code>
-      </p>
-    </td>
-  </tr>
-</table>
+#### 🚛 [BSENNA DISTACAR — Site de venda de caminhões](https://bsennacaminhoes.com.br)
+
+Site real de uma loja de caminhões novos e seminovos em Contagem/MG, com catálogo de estoque, página de detalhes de cada caminhão, contato direto pelo WhatsApp e painel administrativo para gerenciar o estoque.
+
+`HTML` `CSS` `JavaScript` `Supabase` `Supabase Auth`
+
+#### 💼 [Portfólio Pessoal](https://github.com/BMagalhaess/Portif-lio---Bernardo-Magalh-es)
+
+Página pessoal apresentando quem eu sou, minha formação e minhas habilidades como desenvolvedor.
+
+`HTML` `CSS` `JavaScript`
+
+#### 🎉 [Chá de Boas-Vindas](https://github.com/BMagalhaess/Cha-De-Boas-Vindas)
+
+Página de evento feita para uso familiar, com prazo curto de entrega — do layout à publicação em um dia.
+
+`HTML` `CSS` `JavaScript`
+
+#### 🗣️ Site profissional de fonoaudiologia *(em desenvolvimento)*
+
+Site completo para uma profissional de fonoaudiologia infantil em Belo Horizonte, com especialidades, depoimentos de pacientes e agendamento pelo WhatsApp.
+
+`HTML` `CSS` `JavaScript`
 
 ---
 
-### 🖥️ Current Directives // Status do Terminal
+### 🖥️ No Momento
 
 ```bash
-$ root@jarvis-core:~# cat current_goals.json
+$ bernardo@github:~# cat objetivos.json
 {
-  "learning_roadmap": ["Advanced System Architecture", "Cloud Infrastructure", "AI Integration"],
-  "current_focus": "Building high-performance APIs and refined UI/UX designs",
-  "open_to_collaborate": true
+  "foco_atual": "Sites profissionais para negócios reais",
+  "em_andamento": ["Site de fonoaudiologia", "Nova versão do site BSENNA"],
+  "evoluindo_em": ["JavaScript", "Banco de dados", "UI/UX"],
+  "aberto_a_projetos": true
 }
-$ root@jarvis-core:~# _
+$ bernardo@github:~# _
 ```
 
 ---
 
-### 📊 System Analytics // GitHub Stats
+### 📊 GitHub Stats
 
 <div align="center">
 
-  <!-- Readme Stats & Top Languages -->
   <img height="185" src="https://github-readme-stats.vercel.app/api?username=BMagalhaess&show_icons=true&theme=cyberpunk&hide_border=true&title_color=00F2FE&icon_color=00F2FE&text_color=ffffff&bg_color=050505" alt="GitHub Stats" />
   <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BMagalhaess&layout=compact&theme=cyberpunk&hide_border=true&title_color=00F2FE&text_color=ffffff&bg_color=050505" alt="Top Languages" />
 
-  <br/><br/>
-
-  <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BMagalhaess&theme=cyberpunk&hide_border=true&background=050505&ring=00F2FE&fire=00F2FE&currStreakLabel=00F2FE" alt="Streak Stats" />
-
-  <br/><br/>
-
-  <!-- Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BMagalhaess&theme=react-dark&bg_color=050505&color=00F2FE&line=00F2FE&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
-
 </div>
 
 ---
 
-### 🏆 System Achievements // GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BMagalhaess&theme=onedark&column=4&margin-w=15&margin-h=15&no-bg=true" alt="GitHub Trophies" />
-</div>
-
----
-
-### 🐍 Snake Contribution Matrix
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/BMagalhaess/BMagalhaess/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-<!-- RODAPÉ ELEGANTE -->
 <div align="center">
 
-  <br/>
-  
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,60:4FACFE,100:00F2FE&height=120&section=footer" width="100%" alt="Footer Banner"/>
 
   <br/>
 
-  <sub>
-    <b>SYSTEM STATUS: FULLY OPERATIONAL</b> • Designed with Cyberpunk & JARVIS Visual Aesthetics
-  </sub>
+  <sub><b>Desenvolvido por Bernardo Magalhães</b></sub>
 
 </div>
