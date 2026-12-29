@@ -39,7 +39,6 @@ Sou **técnico em T.I. formado pelo COTEMIG, unidade Barroca**, e desenvolvo **s
 | 🚛 **[BSENNA DISTACAR](https://bsennacaminhoes.com.br)** | Site real de loja de caminhões novos e seminovos em Contagem/MG: catálogo de estoque, página de cada caminhão, contato pelo WhatsApp e painel administrativo | `HTML` `CSS` `JavaScript` `Supabase` |
 | 🗣️ **Site de fonoaudiologia** *(em desenvolvimento)* | Site completo para profissional de fonoaudiologia infantil em BH: especialidades, depoimentos de pacientes e agendamento pelo WhatsApp | `HTML` `CSS` `JavaScript` |
 | 💼 **[Portfólio pessoal](https://github.com/BMagalhaess/portfolio-bernardo-magalhaes)** | Página pessoal com minha formação e habilidades como desenvolvedor | `HTML` `CSS` `JavaScript` |
-| 🎉 **[Chá de Boas-Vindas](https://github.com/BMagalhaess/Cha-De-Boas-Vindas)** | Página de evento familiar entregue em um dia, do layout à publicação | `HTML` `CSS` `JavaScript` |
 
 ## 🎯 O que eu construo
 
